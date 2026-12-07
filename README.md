@@ -32,6 +32,7 @@ __*Tehát a fenti esetben sem egy `wget` dokumentáció lesz majd olvasható, ha
 
 #### Letöltések
 - [yt-dlp – videók és zenék letöltése](Letöltések/yt-dlp.md)
+- [wget – teljes weboldal letöltése](Letöltések/wget)
 #### Fejlesztés
 - **Git és Github alapok**
 	- [terminal utasítások](Github/git_github.md)
