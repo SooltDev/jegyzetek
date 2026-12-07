@@ -29,6 +29,9 @@ __*Tehát a fenti esetben sem egy `wget` dokumentáció lesz majd olvasható, ha
 #### Linux
 - [flatpak](Linux/flatpak_cheatsheet.md)
 
+
+#### Letöltések
+- [yt-dlp – videók és zenék letöltése](Letöltések/yt-dlp.md)
 #### Fejlesztés
 - **Git és Github alapok**
 	- [terminal utasítások](Github/git_github.md)
