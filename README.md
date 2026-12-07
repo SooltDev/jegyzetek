@@ -1,6 +1,6 @@
-# docs
+# Jegyzetek
 
-### Magyar nyelvű dokumentációk.
+### Magyar nyelvű dokumentációk, megoldások, jegyzetek.
 
 Egy gyűjtemény gyakorlati IT megoldásokról, Linux parancsokról, web scrapingről, automatizálásról, a hétköznapokban felmerülő problémák megoldásairól, és egyéb jegyzetekről. 
 
