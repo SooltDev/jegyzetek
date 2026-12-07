@@ -2,7 +2,8 @@
 
 ### Magyar nyelvű dokumentációk.
 
-Egy gyűjtemény gyakorlati IT megoldásokról, Linux parancsokról, web scrapingről, automatizálásról, a hétköznapokban felmerülő problémák megoldásairól. 
+Egy gyűjtemény gyakorlati IT megoldásokról, Linux parancsokról, web scrapingről, automatizálásról, a hétköznapokban felmerülő problémák megoldásairól, és egyéb jegyzetekről. 
+
 Minden, itt felelhető jegyzetet, megoldást, az internet felhasználásával, **ingyen kaptam, ezért ingyen is adom!**
 
 > [!WARNING]
