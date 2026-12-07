@@ -2,7 +2,7 @@
 
 ### Magyar nyelvű dokumentációk, megoldások, jegyzetek.
 
-Egy gyűjtemény gyakorlati IT megoldásokról, Linux parancsokról, web scrapingről, automatizálásról, a hétköznapokban felmerülő problémák megoldásairól, és egyéb jegyzetekről. 
+Egy gyűjtemény gyakorlati IT megoldásokról,  _**Linux**_ parancsokról, web scrapingről, automatizálásról, a hétköznapokban felmerülő problémák megoldásairól, és egyéb jegyzetekről. 
 
 Minden, itt felelhető jegyzetet, megoldást, az internet felhasználásával, **ingyen kaptam, ezért ingyen is adom!**
 
@@ -24,4 +24,17 @@ wget -mkEpnp https://example.com/
 És le is töltődött a kért oldal, úgy, hogy a linkeket (beleértve a scripteket képeket, css állományokat is) átalakította a letöltött oldalak elérési útvonalára.
 __*Tehát a fenti esetben sem egy `wget` dokumentáció lesz majd olvasható, hanem egy-egy konkrét problémára való megoldás.*__
 
+## Tartalomjegyzék
+
+#### Linux
+- [flatpak](Linux/flatpak_cheatsheet.md)
+
+#### Fejlesztés
+- **Git és Github alapok**
+	- [terminal utasítások](Github/git_github.md)
+- **Javascript**
+	- [JSON](Javascript/JSON.md)
+	- [Regulris kifejezések](Javascript/regexp.md)
+- **Böngészők**
+	- [A console használata, érdekességek](Browser/console.md)
 
