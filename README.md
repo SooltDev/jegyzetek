@@ -28,6 +28,7 @@ __*Tehát a fenti esetben sem egy `wget` dokumentáció lesz majd olvasható, ha
 
 #### Linux
 - [flatpak](Linux/flatpak_cheatsheet.md)
+- [apt – csomagkezelő](Linux/apt.md)
 
 
 #### Letöltések
