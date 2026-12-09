@@ -46,7 +46,7 @@ Ez az alap, ami a legtöbb helyen (így Obsidianban is) következetesen működi
 
 - **Kódblokk**: 
 ```markdown
- ```javascript
+```javascript
 	//code
  ```
 ```
