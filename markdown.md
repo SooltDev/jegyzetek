@@ -45,11 +45,9 @@ Ez az alap, ami a legtöbb helyen (így Obsidianban is) következetesen működi
 - **Inline kód**: `` `kód` ``
 
 - **Kódblokk**: 
-```markdown
-```javascript
-	//code
- ```
-```
+````markdown ```bash git status git add . git commit -m "Frissítés" ```
+
+---
 
   ```
 - **Idézet**: `> Ez egy idézet szöveg.`
