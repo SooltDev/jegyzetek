@@ -13,7 +13,7 @@ Majd innen ki lehet másolni, vagy a **2.** pontban jelölt módon alkalmazni k�
 
 #### 1. Gépeléssel
 
-> [!INFO]
+> [!NOTE]
 > Az alábbi megoldás bármilyen felületen működik Linux alatt, ahova szöveget lehet írni!
 
 Unicode gépelésének bekapcsolásáhoy nyomd meg a `Ctrl+Shift+U` billentyűkombinációt. Ekkor megjelenik egy u̲ (aláhúzott u) ez jelzi, hogy unicode módban vagyunk. Ebben az állapotban be kell gépelnünk a kivánt karakter kódját, és megnyomni az `Enter` billentyűt. Ekkor kilépünk a unicode gépelési módból, és megjelenik a kívánt karakter.
