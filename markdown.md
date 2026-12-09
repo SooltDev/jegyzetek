@@ -45,13 +45,13 @@ Ez az alap, ami a legtöbb helyen (így Obsidianban is) következetesen működi
 - **Inline kód**: `` `kód` ``
 
 - **Kódblokk**: 
-  ```
-```javascript
+```markdown
+\`\`\`javascript
 	//code
-``` 
+\`\`\`
+```
+
   ```
-
-
 - **Idézet**: `> Ez egy idézet szöveg.`
 - **Vízszintes elválasztó vonal**: `---`
 - **Táblázat**:
