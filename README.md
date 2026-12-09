@@ -8,7 +8,7 @@ Minden, itt felelhető jegyzetet, megoldást, az internet felhasználásával, *
 
 > [!WARNING]
 > Az alábbi jegyzeteket, első sorban magamnak készítem!
-> Amikor sikerül megoldanom valamit, akkor a megfelelő `MarkDown` fájlba elmentem, hogy megőrizzem.
+> Amikor sikerül megoldanom valamit, akkor a megfelelő [`MarkDown`](markdown.md) fájlba elmentem, hogy megőrizzem.
 > Ezért mindenki így is kezelje! Tehát itt mindent a teljesség igénye nélkül teszek közzé. *Ám teljes értékű használhatósággal!*
 
 Viszont minden itt fellelhető megoldás, valós gyakorlati problémák megoldásai, amelyekkel a mindennapi számítógép használattal szembesültem.
@@ -44,3 +44,4 @@ __*Tehát a fenti esetben sem egy `wget` dokumentáció lesz majd olvasható, ha
 - **Böngészők**
 	- [A console használata, érdekességek](Browser/console.md)
 
+[markdown](markdown.md)
