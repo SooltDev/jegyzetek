@@ -29,7 +29,8 @@ __*Tehát a fenti esetben sem egy `wget` dokumentáció lesz majd olvasható, ha
 #### Linux
 - [flatpak](Linux/flatpak_cheatsheet.md)
 - [apt – csomagkezelő](Linux/apt.md)
-
+- [unicode karakterek gépelése](Linux/unicode.md)
+- [grep – az eredményesebb keresésért](Linux/grep.md)
 
 #### Letöltések
 - [yt-dlp – videók és zenék letöltése](Letöltések/yt-dlp.md)

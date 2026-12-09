@@ -103,6 +103,9 @@ sudo apt update && sudo apt full-upgrade && sudo apt autoremove
 
 Nem telepített csomag fájljainak keresése: `sudo apt install apt-file && sudo apt-file update`, utána `apt-file search fajlnev`.
 
+> [!note] Mit keres miben?
+> Az `apt search` az **elérhető** csomagokban keres (tárolólista-cache, név + leírás), a telepítetteket `[telepítve]` jelöli. Telepítettek közt: `dpkg -l | grep '^ii.*kifejezes'` vagy `apt list --installed | grep kifejezes`.
+
 ## Tárolók és kulcsok
 
 - Források: `/etc/apt/sources.list` és `/etc/apt/sources.list.d/` (régi formátum: `.list`, új deb822: `.sources`).
