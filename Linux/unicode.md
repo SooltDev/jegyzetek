@@ -24,6 +24,9 @@ A folyamat lépései:
 3. Gépelünk. Általában 4 karakter egy kód: u̲1FAE3 és `Enter`
 4. Eredmény: 🫣
 
+> [!NOTE]
+> Elsőre furcsának/szokatlannak tűnhet, de ha megszokja ay ember, szinte nem is akar máshogyan unicode karaktereket elővarázsolni.  😉 
+
 #### Az alábbiakban egy pár másolható karaktert mutatok be.
 
 ## ✍️ Írásjelek, tipográfia
@@ -111,7 +114,7 @@ A folyamat lépései:
 | Dupla vonal        | ═ ║ ╔ ╗ ╚ ╝ ╠ ╣ ╦ ╩ ╬ |
 | Lekerekített sarok | ╭ ╮ ╰ ╯               |
 
-A fenti karakterekkel sima txt-ben szoktunk táblázatokat, folyamatokat készíteni. A könnyű hordozhatóság, és szövegtárolás miatt, sokszor az egyik legjbb választás a sima txt. Erre példa az alábbi szövegese álományrészlet.
+A fenti karakterekkel sima txt-ben szoktunk táblázatokat, folyamatokat készíteni. A könnyű hordozhatóság, és szövegtárolás miatt, sokszor az egyik legjobb választás a sima txt. Erre példa az alábbi szövegese álományrészlet.
 
 ```
 ┌──────────────┐
@@ -122,24 +125,27 @@ A fenti karakterekkel sima txt-ben szoktunk táblázatokat, folyamatokat készí
 │ alma │ 12    │        └── README.md
 └──────┴───────┘
 
-──────── Teendők ────────
-[ ] Teendő egy
+──────────── Teendők ────────────
+[ ] Egy teendő
+[-] Folyamatban lévő teendő
 [ ] Másik teendő
-[✓] Elvégzett teendő
-[✗] Befejezetlen teendő
-─────────────────────────
+[✓] Sikeresen elvégzett teendő
+[✗] Sikertelenül zárúló teendő
+─────────────────────────────────
 ```
 
+> [!NOTE]
+> Gyakran én is egy jegyzettömb (notepad) segítségével készítem a teendőim listáit, amikor gyorsan kell. A fenti listát azért is készítettem, hogy innen másolva egszerűen tudjam az egyes státuszú bejegyzéselőkéket másolni. Vagyis, ahogy az `előszóban` írtam, elsősorban egy segédlet magamnak 🙂 Az él vele, aki szeretne 🙂
 ## Smileys, emoji
 
-|Kategória|Karakterek|
-|---|---|
-|Vidám|🙂 😀 😄 😂 😉 😊 😍|
-|Gondolkodó, semleges|🤔 😐 😴 🙄|
-|Szomorú, mérges|🙁 😢 😭 😡 🤯|
-|Kézjelek|👍 👎 👏 🙏 💪 👀|
-|Szív, energia|❤️ 🔥 ✨ 🎉|
-|Jegyzet, munka|📝 📅 ⏰ 🔍 📚|
+| Kategória            | Karakterek           |
+| -------------------- | -------------------- |
+| Vidám                | 🙂 😀 😄 😂 😉 😊 😍 |
+| Gondolkodó, semleges | 🤔 😐 😴 🙄          |
+| Szomorú, mérges      | 🙁 😢 😭 😡 🤯       |
+| Kézjelek             | 👍 👎 👏 🙏 💪 👀    |
+| Szív, energia        | ❤️ 🔥 ✨ 🎉           |
+| Jegyzet, munka       | 📝 📅 ⏰ 🔍 📚        |
 
 ---
 
