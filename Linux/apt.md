@@ -89,7 +89,8 @@ sudo apt update && sudo apt full-upgrade && sudo apt autoremove
 | `sudo dpkg --configure -a` | Félbeszakadt telepítések befejezése |
 | `sudo apt update --fix-missing` | Ha a listák letöltése közben hiba volt |
 
-> [!warning] Lock hiba
+> [!WARNING] 
+> Lock hiba
 > Ha `Could not get lock` hibát kapsz, általában épp fut egy másik apt (pl. automatikus frissítés a háttérben). Várj pár percet — **ne töröld kézzel a lockfájlt.**
 
 ## dpkg-trükkök az apt mellé
