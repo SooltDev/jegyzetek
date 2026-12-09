@@ -45,6 +45,7 @@ Ez az alap, ami a legtöbb helyen (így Obsidianban is) következetesen működi
 - **Inline kód**: `` `kód` ``
 
 - **Kódblokk**: 
+
 ` ```languagename `
 `//Code`
 ` ``` `
