@@ -33,6 +33,7 @@ __*Tehát a fenti esetben sem egy `wget` dokumentáció lesz majd olvasható, ha
 - [grep – az eredményesebb keresésért](Linux/grep.md)
 - [chmod](Linux/chmod.md)
 - [keyboard](Linux/keyboard.md) — Feécserélt `ZY` Angol kiosztás alatt
+- [Copilot gomb ⟶ Jobb Ctrl]
 
 #### Letöltések
 - [yt-dlp – videók és zenék letöltése](Letöltések/yt-dlp.md)
@@ -46,4 +47,4 @@ __*Tehát a fenti esetben sem egy `wget` dokumentáció lesz majd olvasható, ha
 - **Böngészők**
 	- [A console használata, érdekességek](Browser/console.md)
 
-[markdown](markdown.md)
+[markdown](markdown.md) — Alap MD szintaxis
