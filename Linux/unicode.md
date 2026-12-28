@@ -31,21 +31,21 @@ A folyamat lépései:
 
 ## ✍️ Írásjelek, tipográfia
 
-|Jel|Név / mire jó|Kód|
-|---|---|---|
-|–|rövid gondolatjel (en dash, intervallum: 5–10)|U+2013|
-|—|hosszú gondolatjel (em dash, közbevetés)|U+2014|
-|…|három pont (ellipsis)|U+2026|
-|•|felsorolásjel (bullet)|U+2022|
-|‣|háromszög felsorolásjel|U+2023|
-|·|középső pont (elválasztó)|U+00B7|
-|„ ”|magyar külső idézőjel|U+201E / U+201D|
-|» «|magyar belső idézőjel|U+00BB / U+00AB|
-|’|tipográfiai aposztróf|U+2019|
-|§|paragrafus (szakaszjel)|U+00A7|
-|¶|bekezdésjel (pilcrow)|U+00B6|
-|†|lábjegyzet-jelölő (dagger)|U+2020|
-|© ® ™|copyright, védjegy|U+00A9 / U+00AE / U+2122|
+| Jel   | Név / mire jó                                  | Kód                      |
+| ----- | ---------------------------------------------- | ------------------------ |
+| –     | rövid gondolatjel (en dash, intervallum: 5–10) | U+2013                   |
+| —     | hosszú gondolatjel (em dash, közbevetés)       | U+2014                   |
+| …     | három pont (ellipsis)                          | U+2026                   |
+| •     | felsorolásjel (bullet)                         | U+2022                   |
+| ‣     | háromszög felsorolásjel                        | U+2023                   |
+| ·     | középső pont (elválasztó)                      | U+00B7                   |
+| „ ”   | magyar külső idézőjel                          | U+201E / U+201D          |
+| » «   | magyar belső idézőjel                          | U+00BB / U+00AB          |
+| ’     | tipográfiai aposztróf                          | U+2019                   |
+| §     | paragrafus (szakaszjel)                        | U+00A7                   |
+| ¶     | bekezdésjel (pilcrow)                          | U+00B6                   |
+| †     | lábjegyzet-jelölő (dagger)                     | U+2020                   |
+| © ® ™ | copyright, védjegy                             | U+00A9 / U+00AE / U+2122 |
 ## ☑️ Pipák, jelölőnégyzetek
 
 | Jel | Név / mire jó        | Kód    |
@@ -54,7 +54,7 @@ A folyamat lépései:
 | ☑   | pipált négyzet       | U+2611 |
 | ☒   | x-elt négyzet        | U+2612 |
 | ✓   | pipa                 | U+2713 |
-| ✔   | vastag pipa          | U+2714 |
+| ✔   | vastag pipa   | U+2714 |
 | ✗   | x (szavazási)        | U+2717 |
 | ✘   | vastag x             | U+2718 |
 | ✅   | zöld pipa (emoji)    | U+2705 |

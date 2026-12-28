@@ -79,6 +79,8 @@ Amit érdemes tudni a kimenetről:
 
 ---
 
+
+
 ## 4. Videó letöltése szinkronnal (adott hangsáv)
 
 **Először nézd meg, milyen hangsávok vannak:**
@@ -185,6 +187,13 @@ yt-dlp --yes-playlist \
   "https://www.youtube.com/playlist?list=XXXX"
 ```
 
+**_Példa:_**
+A fenti parapcssor `flac` formátumban való letöltéséhez:
+
+```bash
+yt-dlp --yes-playlist -f "bestaudio[acodec^=opus]/bestaudio" -x --audio-format flac --audio-quality 0 --embed-thumbnail --embed-metadata -o "%(playlist_title)s/%(playlist_index)02d - %(title)s.%(ext)s" --download-archive letoltve.txt -i --sleep-requests 0.5 "https://www.youtube.com/playlist?list=PLDhajrZgo0TL9w9gR3so_JPJlkvltpoR9"
+```
+
 | Kapcsoló | Mit tesz |
 |---|---|
 | `--yes-playlist` | Ha a link `watch?v=…&list=…`, enélkül csak EGY videót töltene le |
@@ -207,6 +216,74 @@ A `-s` csak az adott mezőt írja újra. **A `--delete-all`-t ne használd**, me
 
 ---
 
+A `-f` (teljes nevén `--format`) a **formátum-kiválasztó** – ezzel mondod meg a yt-dlp-nek,​ hogy a YouTube-on elérhető sokféle videó- és hangsáv közül pontosan melyiket (melyikeket) kéri.
+
+## Miért van rá szükség?︊
+
+Egy videó alatt nem egyetlen „fájl” van a YouTube szerverein, hanem több, különböző minőségű és formátumú stream:
+
+- videó csak: 144p, 360p, 720p, 1080p (VP9, AV1, H.264)
+- hang csak: Opus 47k, Opus 123k, AAC 130k, AAC 256k (premium)
+- kombinált (videó+hang): 360p, 720p (kis felbontásnál)
+
+Ha nem adsz meg `-f`-et, a yt-dlp alapértelmezés szerint a legjobb **kombinált** formátumot szedi le – ami gyakran csak 720p vagy rosszabb.︎
+
+## A logika: szelektorok
+
+A yt-dlp formátum-kiválasztása egy mini nyelv:
+
+|Kifejezés|Jelentés|
+|---|---|
+|`251`|az a konkrét formátum (itag/id)|
+|`bestaudio` / `bestvideo` / `best`|a legjobb hang / videó / kombinált|
+|`worstaudio`|a legrosszabb hang|
+|`ba` / `bv` / `b`|rövidítések|
+
+### Szűrés szögletes zárójelben
+
+```text
+bestaudio[acodec^=opus]     → legjobb hang, ami Opus kodekű
+bestvideo[height<=1080]     → legjobb videó, max 1080p
+ba[language=hu]             → magyar hangsáv
+bv[vcodec^=vp9]             → legjobb VP9 videó
+```
+
+A `^=` a „szöveg elején egyezik" operátor – az `opus` kódok valójában `opus`, `mp4a.40.2` stb. formában jönnek, ezért kell a `^` prefix egyezés, ne a pontos.︌
+
+### Kombinálás `+`-szal
+
+```
+bv+ba                  → legjobb videó ÉS legjobb hang (összefésülve)
+bv*+ba                 → legjobb videó (amihez hang is tartozhat) + legjobb hang
+bv+ba[language=hu]     → legjobb videó + magyar hangsáv
+```
+
+A `+` azt mondja: „töltsd le külön a két sávot,‍ aztán fésüld össze ffmpeg-gel egyetlen fájlba" (mp4/mkv).
+
+### Alternatíva `/`-szel (fallback)
+
+```text
+bv*+ba/b                  → ha a bv*+ba nem sikerül, akkor kombinált (b)
+ba[language=hu]/ba        → magyar hang, ha nincs, akkor bármelyik hang
+```
+
+## Gyakorlati példák
+
+```bash
+# 1. A YouTube 251-es sávja (legjobb ingyenes Opus hang)
+yt-dlp -f 251 URL
+
+# 2. Legjobb videó + legjobb hang, összefésülve
+yt-dlp -f "bv+ba" URL
+
+# 3. Legjobb videó + magyar hang, fallback ha nincs magyar
+yt-dlp -f "bv+ba[language=hu]/bv+ba" URL
+
+# 4. Csak hang, veszteségmentesen
+yt-dlp -f "bestaudio[acodec^=opus]/bestaudio" -x URL
+```
+
+---
 ## 9. Gyorsreferencia
 
 | Feladat | Parancs |
